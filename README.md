@@ -7,10 +7,10 @@
 
 <br/>
 
-<!-- Kartu Gaya Terminal (dari file SVG yang barusan dibuat) -->
 <div align="center">
-  <img src="./profile-card.svg" alt="Profile Terminal Card" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=Muhammad%20Ali%20Akbar&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Junior%20Software%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=16" width="100%" />
 </div>
+
 
 <br/>
 
