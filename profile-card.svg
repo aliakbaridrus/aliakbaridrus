@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="220" viewBox="0 0 660 220">
+  <style>
+    .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; }
+    .text { font-family: 'Consolas', 'Courier New', monospace; font-size: 14px; white-space: pre; }
+    .dot { fill: #484f58; }
+    .key { fill: #f0883e; font-weight: bold; }
+    .val { fill: #79c0ff; }
+  </style>
+
+  
+  <rect class="bg" x="1" y="1" width="658" height="218" rx="10" />
+
+  
+  <text class="text" x="24" y="40"><tspan class="dot">. </tspan><tspan class="key">Languages.Programming:</tspan><tspan class="dot"> ..... </tspan><tspan class="val">JS, TS, Dart, Python, C++, Java, PHP</tspan></text>
+  <text class="text" x="24" y="64"><tspan class="dot">. </tspan><tspan class="key">Languages.Markup:</tspan><tspan class="dot"> ........................ </tspan><tspan class="val">HTML5, CSS3, JSON, SQL</tspan></text>
+  <text class="text" x="24" y="88"><tspan class="dot">. </tspan><tspan class="key">Languages.Spoken:</tspan><tspan class="dot"> ............................ </tspan><tspan class="val">Indonesian, English</tspan></text>
+
+  <text class="text" x="24" y="112"><tspan class="dot">.</tspan></text>
+
+  <text class="text" x="24" y="136"><tspan class="dot">. </tspan><tspan class="key">Focus:</tspan><tspan class="dot"> .................... </tspan><tspan class="val">Junior Software Engineer &amp; Full Stack</tspan></text>
+  <text class="text" x="24" y="160"><tspan class="dot">. </tspan><tspan class="key">Frameworks:</tspan><tspan class="dot"> ....... </tspan><tspan class="val">React, Vue, Node.js, Laravel, Flutter, Spring</tspan></text>
+  <text class="text" x="24" y="184"><tspan class="dot">. </tspan><tspan class="key">Databases:</tspan><tspan class="dot"> .......................... </tspan><tspan class="val">MySQL, PostgreSQL, Firebase</tspan></text>
+</svg>
