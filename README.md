@@ -26,7 +26,12 @@
 
 <br/>
 
-72548063743461000378548
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165em" src="https://github-stats-extended.vercel.app/api?username=aliakbaridrus&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aliakbaridrus&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 <br/>
 
